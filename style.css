@@ -972,3 +972,235 @@ footer {
         margin: 0 auto 10px;
     }
 }
+
+/* PÁGINA DE MOTOS À VENDA */
+
+.motos-venda {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.motos-venda h2 {
+    color: #ff6b00;
+    margin-bottom: 30px;
+}
+
+.moto-card {
+    background-color: #222;
+    max-width: 350px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(255, 107, 0, 0.3);
+}
+
+.moto-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.moto-card h3 {
+    color: #ff6b00;
+    margin: 15px 0;
+}
+
+.moto-card p {
+    margin-bottom: 20px;
+}
+
+.moto-card a {
+    display: inline-block;
+    background-color: #ff6b00;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.moto-card a:hover {
+    background-color: #e65c00;
+}
+
+/* PAINEL ADMINISTRATIVO */
+
+.painel-admin {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+.painel-admin h2 {
+    color: #ff6600;
+    margin-bottom: 20px;
+}
+
+.painel-admin h3 {
+    margin: 25px 0 15px;
+}
+
+.painel-admin form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: #1c1c1c;
+    padding: 25px;
+    border: 1px solid #333;
+    border-radius: 12px;
+}
+
+.painel-admin [hidden] {
+    display: none !important;
+}
+
+.painel-admin input,
+.painel-admin textarea {
+    width: 100%;
+    padding: 12px;
+    background: #111;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.painel-admin textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.painel-admin input:focus,
+.painel-admin textarea:focus {
+    outline: none;
+    border-color: #ff6600;
+}
+
+.painel-admin button {
+    background: #ff6600;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.painel-admin button:hover {
+    background: #e65c00;
+}
+
+#btn-sair {
+    background: #b22222;
+}
+
+#mensagem-login {
+    margin: 15px 0;
+}
+
+#area-admin {
+    padding: 20px 0;
+}
+/* MOTOS CADASTRADAS NO PAINEL */
+
+.moto-admin {
+    background: #1c1c1c;
+    border: 1px solid #444;
+    border-left: 4px solid #ff6600;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.moto-admin h3 {
+    color: #ff6600;
+    margin: 0 0 10px;
+}
+
+.moto-admin p {
+    margin: 5px 0;
+}
+.painel-admin .btn-excluir {
+    background: #b22222;
+    margin-top: 15px;
+}
+
+.painel-admin .btn-excluir:hover {
+    background: #8b0000;
+}
+
+/* FOTO DA MOTO NO PAINEL ADMINISTRATIVO */
+
+.foto-moto-admin {
+    width: 100%;
+    max-width: 280px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ff6600;
+    margin-bottom: 15px;
+    display: block;
+}
+
+/* BOTOES DE STATUS DAS MOTOS */
+
+.painel-admin .btn-vendida {
+    background-color: #b45309;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.painel-admin .btn-disponivel {
+    background-color: #15803d;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.painel-admin .btn-vendida:hover,
+.painel-admin .btn-disponivel:hover {
+    opacity: 0.8;
+}
+
+/* ORGANIZACAO DAS MOTOS A VENDA */
+
+#lista-motos-publicas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 15px;
+    justify-items: center;
+}
+
+#lista-motos-publicas .moto-card {
+    width: 100%;
+    max-width: 320px;
+    margin: 0;
+}
+
+#lista-motos-publicas > p {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    #lista-motos-publicas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    #lista-motos-publicas {
+        grid-template-columns: 1fr;
+    }
+}
