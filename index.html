@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -14,23 +15,24 @@
 
     <!-- CABEÇALHO -->
 
-<header class="cabecalho">
+    <header class="cabecalho">
 
-    <button type="button" class="menu-mobile" onclick="abrirMenu()">
-        ☰
-    </button>
+        <button type="button" class="menu-mobile" onclick="abrirMenu()">
+            ☰
+        </button>
 
-    <nav class="menu" id="menu">
-    <a href="#inicio">Início</a>
-    <a href="#servicos">Serviços</a>
-    <a href="#sobre">Sobre nós</a>
-    <a href="motos.html">Motos à venda</a>
-    <a href="#contato">Contato</a>
-</nav>
-</header>
+        <nav class="menu" id="menu">
+            <a href="#inicio">Início</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#sobre">Sobre nós</a>
+            <a href="motos.html">Motos à venda</a>
+            <a href="#contato">Contato</a>
+        </nav>
 
+    </header>
 
     <!-- APRESENTAÇÃO -->
+
     <section id="inicio">
 
         <h2>Sua moto merece o melhor cuidado!</h2>
@@ -40,65 +42,74 @@
             para sua motocicleta.
         </p>
 
-        <a href="https://wa.me/5551981527052?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20minha%20moto."
-           target="_blank">
+        <a href="#contato">
             Solicitar orçamento
         </a>
 
     </section>
 
     <!-- SERVIÇOS -->
+
     <section id="servicos">
-<h2>Nossos serviços</h2>
 
-    <p class="subtitulo">
-        Cuidado e qualidade para sua motocicleta.
-    </p>
+        <h2>Nossos serviços</h2>
 
-    <div class="servicos-container">
+        <p class="subtitulo">
+            Cuidado e qualidade para sua motocicleta.
+        </p>
 
-        <div class="servico-card">
-            <img src="img/troca-oleo.jpg"
-            <h3>Troca de óleo</h3>
-            <p>
-                Manutenção do óleo para ajudar
-                a proteger o motor da sua moto.
-            </p>
+        <div class="servicos-container">
+
+            <div class="servico-card">
+                <img src="img/troca-oleo.jpg" alt="Troca de óleo">
+
+                <h3>Troca de óleo</h3>
+
+                <p>
+                    Manutenção do óleo para ajudar
+                    a proteger o motor da sua moto.
+                </p>
+            </div>
+
+            <div class="servico-card">
+                <img src="img/revisao-geral.jpg" alt="Revisão geral">
+
+                <h3>Revisão geral</h3>
+
+                <p>
+                    Verificação dos principais
+                    componentes da motocicleta.
+                </p>
+            </div>
+
+            <div class="servico-card">
+                <img src="img/freios.jpg" alt="Manutenção de freios">
+
+                <h3>Freios</h3>
+
+                <p>
+                    Inspeção e manutenção do
+                    sistema de freios.
+                </p>
+            </div>
+
+            <div class="servico-card">
+                <img src="img/eletrica.jpg" alt="Elétrica de motocicletas">
+
+                <h3>Elétrica</h3>
+
+                <p>
+                    Diagnóstico e manutenção
+                    do sistema elétrico.
+                </p>
+            </div>
+
         </div>
 
-        <div class="servico-card">
-           <img src="img/revisao-geral.jpg"
-            <h3>Revisão geral</h3>
-            <p>
-                Verificação dos principais
-                componentes da motocicleta.
-            </p>
-        </div>
-
-        <div class="servico-card">
-            <img src="img/freios.jpg"
-            <h3>Freios</h3>
-            <p>
-                Inspeção e manutenção do
-                sistema de freios.
-            </p>
-        </div>
-
-        <div class="servico-card">
-            <img src="img/eletrica.jpg"
-            <h3>Elétrica</h3>
-            <p>
-                Diagnóstico e manutenção
-                do sistema elétrico.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
+    </section>
 
     <!-- SOBRE -->
+
     <section id="sobre">
 
         <h2>Sobre a Barbieri Motos</h2>
@@ -111,70 +122,86 @@
     </section>
 
     <!-- CONTATO -->
+
     <section id="contato">
 
-<h2>Solicite seu orçamento</h2>
-<p>Preencha os dados abaixo e envie sua solicitação pelo WhatsApp.</p>
+        <h2>Solicite seu orçamento</h2>
 
-<form id="form-orcamento">
-    <label for="nome">Seu nome:</label>
-    <input type="text" id="nome" placeholder="Digite seu nome" required>
+        <p>
+            Preencha os dados abaixo e envie sua solicitação pelo WhatsApp.
+        </p>
 
-    <label for="moto">Modelo da moto:</label>
-    <input type="text" id="moto" placeholder="Ex: Honda CG 160" required>
+        <form id="form-orcamento">
 
-    <label for="ano">Ano da moto:</label>
-    <input type="text" id="ano" placeholder="Ex: 2022" required>
+            <label for="nome">Seu nome:</label>
 
-    <label for="servico">Serviço desejado:</label>
-    <select id="servico" required>
-        <option value="">Escolha um serviço</option>
-        <option value="Troca de óleo">Troca de óleo</option>
-        <option value="Revisão geral">Revisão geral</option>
-        <option value="Freios">Freios</option>
-        <option value="Elétrica">Elétrica</option>
-        <option value="Outro">Outro</option>
-    </select>
+            <input type="text" id="nome"
+                placeholder="Digite seu nome" required>
 
-    <label for="problema">Conte um pouco sobre o que precisa:</label>
-    <textarea id="problema" placeholder="Descreva o problema ou serviço"></textarea>
+            <label for="moto">Modelo da moto:</label>
 
-    <button type="submit">Enviar pelo WhatsApp</button>
-</form>
+            <input type="text" id="moto"
+                placeholder="Ex: Honda CG 160" required>
 
-        <h2>Entre em contato</h2>
+            <label for="ano">Ano da moto:</label>
 
-        <p>WhatsApp: (51) 98152-7052</p>
+            <input type="text" id="ano"
+                placeholder="Ex: 2022" required>
 
-        <a href="https://wa.me/5551981527052"
-           target="_blank">
-            Falar pelo WhatsApp
-        </a>
+            <label for="servico">Serviço desejado:</label>
+
+            <select id="servico" required>
+
+                <option value="">Escolha um serviço</option>
+                <option value="Troca de óleo">Troca de óleo</option>
+                <option value="Revisão geral">Revisão geral</option>
+                <option value="Freios">Freios</option>
+                <option value="Elétrica">Elétrica</option>
+                <option value="Outro">Outro</option>
+
+            </select>
+
+            <label for="problema">
+                Conte um pouco sobre o que precisa:
+            </label>
+
+            <textarea id="problema"
+                placeholder="Descreva o problema ou serviço"></textarea>
+
+            <button type="submit">
+                Enviar pelo WhatsApp
+            </button>
+
+        </form>
 
     </section>
 
-<!-- BOTÃO FLUTUANTE WHATSAPP -->
+    <!-- BOTÃO FLUTUANTE WHATSAPP -->
 
-<a
-    href="https://wa.me/5551981527052?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento."
-    class="whatsapp-flutuante"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Falar com a Barbieri Motos pelo WhatsApp">
+    <a href="https://wa.me/5551981527052"
+        class="whatsapp-flutuante"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Falar com a Barbieri Motos pelo WhatsApp">
 
-    WhatsApp 💬
+        💬
 
-</a>
+    </a>
 
     <!-- RODAPÉ -->
+
     <footer>
 
-        <p>© 2026 Barbieri Motos - </p>
-<a href="admin.html" class="link-admin">
-    🔒 Área administrativa
-</a>
+        <p>© 2026 Barbieri Motos</p>
+
+        <a href="admin.html" class="link-admin">
+            🔒 Área administrativa
+        </a>
+
     </footer>
 
     <script src="script.js"></script>
+
 </body>
+
 </html>
