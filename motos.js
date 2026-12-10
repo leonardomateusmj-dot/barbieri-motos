@@ -98,7 +98,7 @@ async function carregarMotosPublicas() {
             const whatsapp = document.createElement("a");
 
             whatsapp.href =
-                "https://wa.me/5551981527052?text=" +
+                "https://wa.me/5551995835615?text=" +
                 encodeURIComponent(mensagem);
 
             whatsapp.target = "_blank";
