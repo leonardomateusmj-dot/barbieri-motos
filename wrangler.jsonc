@@ -4,6 +4,16 @@
     "compatibility_date": "2026-12-07",
     "assets": {
         "directory": "."
-    }
+    },
+    "workers_dev": true,
+    "routes": [
+        {
+            "pattern": "www.barbierimotos.com.br",
+            "custom_domain": true
+        },
+        {
+            "pattern": "barbierimotos.com.br",
+            "custom_domain": true
+        }
+    ]
 }
-
