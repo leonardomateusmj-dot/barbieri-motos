@@ -1,0 +1,9 @@
+.git/
+.wrangler/
+.github/
+.vscode/
+node_modules/
+wrangler.jsonc
+.assetsignore
+.env*
+.dev.vars*
