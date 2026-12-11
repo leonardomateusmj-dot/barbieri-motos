@@ -1,0 +1,109 @@
+# 🏍️ Barbieri Motos
+
+## Sobre o projeto
+
+Site comercial desenvolvido para uma oficina especializada em motocicletas, com o objetivo de divulgar serviços, facilitar o contato com clientes e gerenciar anúncios de motos à venda.
+
+Este é meu primeiro projeto Web Full Stack, desenvolvido durante minha formação em Análise e Desenvolvimento de Sistemas, com apoio de inteligência artificial.
+
+## 🌐 Site oficial
+
+[Acessar Barbieri Motos](https://www.barbierimotos.com.br)
+
+## 🚀 Funcionalidades
+
+- Interface moderna e responsiva.
+- Apresentação dos serviços da oficina.
+- Formulário de solicitação de orçamento.
+- Integração com WhatsApp.
+- Catálogo de motocicletas à venda.
+- Painel administrativo com login.
+- Cadastro, edição e exclusão de anúncios.
+- Controle de motocicletas vendidas.
+- Upload e armazenamento de imagens.
+- Integração com API REST e banco de dados.
+
+## 🛠️ Tecnologias utilizadas
+
+### Front-end
+
+- HTML5
+- CSS3
+- JavaScript
+
+### Back-end
+
+- JavaScript
+- Cloudflare Workers
+- API REST
+- Cloudflare D1
+- SQL
+
+### Infraestrutura e ferramentas
+
+- Git e GitHub
+- Visual Studio Code
+- Cloudinary
+- Cloudflare
+- Domínio próprio e HTTPS
+
+## 📂 Estrutura do projeto
+
+| Arquivo | Finalidade |
+|---|---|
+| index.html | Página principal |
+| style.css | Estilização e responsividade |
+| script.js | Interações e formulário |
+| motos.html | Catálogo de motocicletas |
+| motos.js | Integração do catálogo com a API |
+| admin.html | Interface administrativa |
+| admin.js | Funcionalidades administrativas |
+| wrangler.jsonc | Configuração de implantação |
+| img/ | Imagens do site |
+
+## ⚙️ Arquitetura do sistema
+
+O Front-end realiza requisições HTTP para uma API REST hospedada no Cloudflare Workers.
+
+A API processa as solicitações e utiliza o banco de dados Cloudflare D1 para armazenar os anúncios.
+
+As imagens das motocicletas são armazenadas no Cloudinary.
+
+O Back-end é hospedado separadamente deste repositório.
+
+## 🔐 Segurança
+
+O sistema administrativo utiliza autenticação, controle de sessões e restrição de acesso às operações administrativas.
+
+## 📚 Aprendizados
+
+Durante o desenvolvimento deste projeto, pratiquei:
+
+- Desenvolvimento de interfaces web.
+- Responsividade para computadores e celulares.
+- Manipulação do DOM.
+- Integração entre Front-end e Back-end.
+- Operações CRUD.
+- Banco de dados SQL.
+- Autenticação e gerenciamento de sessões.
+- Versionamento de código.
+- Publicação de aplicações em nuvem.
+- Configuração de domínio e DNS.
+
+## 📌 Status do projeto
+
+Publicado e em funcionamento, com possibilidade de melhorias futuras.
+
+## 👨‍💻 Desenvolvedor
+
+Leonardo Mateus
+
+Estudante de Análise e Desenvolvimento de Sistemas.
+
+Desenvolvedor Front-end em formação, com conhecimentos iniciais de Back-end.
+
+[Meu LinkedIn](https://www.linkedin.com/in/leonardo-mateus-345194440/)
+
+---
+
+Projeto desenvolvido com foco em aprendizado prático e aplicação de tecnologia em um negócio real.
